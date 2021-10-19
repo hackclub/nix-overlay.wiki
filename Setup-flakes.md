@@ -42,4 +42,5 @@ Then add the overlay in your packages' overlays <br>
 }
 ```
 
-Rebuild the system and use 
+Rebuild the system and use the packages from the overlay as you would normally use a package from nixpkgs! <br>
+Feel free to ask in #nix on the Slack if you have any issues or doubts
