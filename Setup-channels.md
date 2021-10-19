@@ -1,4 +1,4 @@
-To set up the overlay with flakes, # # put the following in your Home-Manager config or NixOS config depending on what you use to install packages.
+To set up the overlay with channels, put the following in your Home-Manager config or NixOS config depending on what you use to install packages.
 
 Replace the `<rev>` with the commit you want to fetch. 
 
