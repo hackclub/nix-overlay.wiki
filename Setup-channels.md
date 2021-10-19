@@ -3,6 +3,7 @@ To set up the overlay with channels, put the following in your Home-Manager conf
 Replace the `<rev>` with the commit you want to fetch. 
 
 ```nix
+# !!This is the top of the file!!
 let
   # At the time of writing, latest rev is 389cb1fbf18b44a04f894b641a9c68bca9e83b3f
   hackclub-overlay = import (builtins.fetchTarball {
@@ -12,6 +13,8 @@ let
   pkgs = import <nixpkgs> { overlays = [ hackclub-overlay ]; };
 in
 {
+  # .... other config
+   
   # install packages
   environment.systemPackages = [
     pkgs.<package>
